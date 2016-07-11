@@ -33,6 +33,8 @@ Welcome to the node-project-5 wiki!
 
 ###STEP1.node环境初始化
 
+> 本步骤源代码可以在 [step-0](https://github.com/qcourse/node-project-5/tree/workflow/step-0) 分支上获取
+
 ###STEP2.上传图片到本地服务器
 
 ###STEP3.上传图片到万象优图服务器
