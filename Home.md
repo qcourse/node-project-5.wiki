@@ -12,7 +12,7 @@ Welcome to the node-project-5 wiki!
 ##如何运行或测试应用
 
 启动项目后，可以通过Postman来进行模拟请求，相关的Postman设置可以点击下面链接：
-[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/bf1a387c72503ec19560)
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://www.getpostman.com/collections/312342fc655340b78f9e)
 
 ### 知识
 
