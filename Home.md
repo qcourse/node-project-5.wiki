@@ -35,9 +35,41 @@ Welcome to the node-project-5 wiki!
 
 > 本步骤源代码可以在 [step-0](https://github.com/qcourse/node-project-5/tree/workflow/step-0) 分支上获取
 
+首先我们引入express并启动一个web server,（此处略去nodejs安装与环境配置过程，可自行谷歌~）代码如下：
+
+```js
+// server.js
+'use strict';
+
+const express = require("express");
+
+function start(port) {
+    const app = express();
+    app.get("/", (request, response) => {
+        response.write("It works!");
+        response.end();
+    });
+    app.listen(port || 3000);
+}
+
+start();
+```
+
+> 本项目每个文件开头都有个 `'use strict'` 语句，其作用可以参考 [Strict Mode - MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode)
+
+上面的代码写好后可以直接在本地启动:
+```bash
+node server.js
+```
+
+此时访问本地地址 http://127.0.0.1:3000 ，应该可以看到页面输出了一句简单的 `"Qcloud node course 5"`。
+
+
 ###STEP1.上传图片到本地服务器
 
 > 本步骤源代码可以在 [step-1](https://github.com/qcourse/node-project-5/tree/workflow/step-1) 分支上获取
+
+
 
 ###STEP2.上传图片到万象优图服务器
 
