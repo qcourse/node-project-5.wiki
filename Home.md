@@ -37,27 +37,27 @@ Welcome to the node-project-5 wiki!
 
 ###STEP1.上传图片到本地服务器
 
-> 本步骤源代码可以在 [step-0](https://github.com/qcourse/node-project-5/tree/workflow/step-1) 分支上获取
+> 本步骤源代码可以在 [step-1](https://github.com/qcourse/node-project-5/tree/workflow/step-1) 分支上获取
 
 ###STEP2.上传图片到万象优图服务器
 
-> 本步骤源代码可以在 [step-0](https://github.com/qcourse/node-project-5/tree/workflow/step-2) 分支上获取
+> 本步骤源代码可以在 [step-2](https://github.com/qcourse/node-project-5/tree/workflow/step-2) 分支上获取
 
 ###STEP3.根据文件名获取上传成功的文件信息
 
-> 本步骤源代码可以在 [step-0](https://github.com/qcourse/node-project-5/tree/workflow/step-3) 分支上获取
+> 本步骤源代码可以在 [step-3](https://github.com/qcourse/node-project-5/tree/workflow/step-3) 分支上获取
 
 ###STEP4.根据文件名以及指定的宽高对图片进行处理并返回处理后的图片信息
 
-> 本步骤源代码可以在 [step-0](https://github.com/qcourse/node-project-5/tree/workflow/step-4) 分支上获取
+> 本步骤源代码可以在 [step-4](https://github.com/qcourse/node-project-5/tree/workflow/step-4) 分支上获取
 
 ###STEP5.根据文件名以及指定的角度参数对图片进行处理并返回处理后的图片信息
 
-> 本步骤源代码可以在 [step-0](https://github.com/qcourse/node-project-5/tree/workflow/step-5) 分支上获取
+> 本步骤源代码可以在 [step-5](https://github.com/qcourse/node-project-5/tree/workflow/step-5) 分支上获取
 
 ###STEP6.根据文件名删除图片
 
-> 本步骤源代码可以在 [step-0](https://github.com/qcourse/node-project-5/tree/workflow/step-6) 分支上获取
+> 本步骤源代码可以在 [step-6](https://github.com/qcourse/node-project-5/tree/workflow/step-6) 分支上获取
 
 ###STEP7.正式环境部署和后续问题
 
